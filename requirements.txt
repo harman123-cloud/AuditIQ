@@ -1,0 +1,10 @@
+streamlit
+groq
+pdfplumber
+python-dotenv
+pandas
+openpyxl
+pymupdf
+python-docx
+Pillow
+xlrd
