@@ -1,4 +1,4 @@
-# AuditIQ — AI-Powered Invoice Audit System
+ # AuditIQ — AI-Powered Invoice Audit System
 
 > Built for the Mosaic Wellness Fellowship · Finance Operations Track
 
@@ -42,25 +42,25 @@ Works on **any invoice format** without pre-configuration:
 
 ## Key Features
 
-**🔍 AI Extraction**
+** AI Extraction**
 - Extracts vendor name, invoice number, date, line items, quantities, rates, GST, HSN codes
 - Uses vision model for scanned/image invoices, text model for digital PDFs
 - 3-library fallback for scanned PDFs (PyMuPDF → pdf2image → pypdfium2)
 - 4-stage JSON recovery — never crashes on malformed AI output
 
-**📊 Accuracy Engine**
+** Accuracy Engine**
 - Weighted confidence scoring — arithmetic checks (99%) carry more weight than heuristic checks (88%)
 - Grades every audit A+ / A / B / C / D
 - Flags weak extraction fields before you rely on results
 - GST double-flag deduplication — same root cause counted once
 
-**💼 Finance Dashboard**
+** Finance Dashboard**
 - Total billed vs correct amount
 - Payment hold alerts for HIGH severity issues
 - Vendor risk scoring across audit history
 - Downloadable Word report with findings and recommended actions
 
-**🗂️ Rate Card Management**
+** Rate Card Management**
 - Upload rate cards in any format — PDF, Excel, image, CSV
 - AI extracts vendor name, item rates, and GST automatically
 - Vendor database built entirely from your own contracts
